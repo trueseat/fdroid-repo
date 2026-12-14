@@ -1,13 +1,12 @@
-# CI automation (pending workflow scope)
+# CI automation
 
-The intended workflow is `.github/workflows/update-repo.yml`: on manual
-dispatch (input: version) or on push of a new APK under `repo/`, it
-installs fdroidserver + JDK + apksigner, runs `scripts/add-release.sh`,
-and commits the regenerated index. GitHub Pages then serves the result.
-
-It is not pushed yet: the maintainer `gh` token lacks the `workflow`
-scope, so GitHub rejects workflow-file pushes. Once the scope is granted
-(`gh auth refresh -s workflow`), push the workflow below as-is.
+The workflow is `.github/workflows/update-repo.yml`: on manual
+dispatch (input: version), it installs fdroidserver + JDK + apksigner,
+runs `scripts/add-release.sh`, and commits the regenerated index.
+GitHub Pages then serves the result. Pushed 2026-12-14 after the
+maintainer `gh` token gained the `workflow` scope. Until the
+`VPNSMGR_RELEASE_TOKEN` secret below is configured, a dispatched run
+skips gracefully with a warning instead of failing.
 
 Secrets already configured on this repo:
 
