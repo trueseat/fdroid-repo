@@ -18,3 +18,6 @@ keystore: keystore.jks
 repo_keyalias: fdroid-repo
 keydname: CN=trueseat F-Droid repo, O=trueseat
 # keystorepass / keypass are injected at signing time, never committed.
+categories:
+  - Connectivity
+  - System
