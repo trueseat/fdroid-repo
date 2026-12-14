@@ -1,0 +1,34 @@
+Categories:
+  - Connectivity
+  - System
+License: GPL-3.0-only
+AuthorName: xphilxs
+SourceCode: https://github.com/xphilxs/Xerox-3020-3025-Print-Plugin-for-Android
+IssueTracker: https://github.com/xphilxs/Xerox-3020-3025-Print-Plugin-for-Android/issues
+Changelog: https://github.com/xphilxs/Xerox-3020-3025-Print-Plugin-for-Android/releases
+
+AutoName: Xerox 3020/3025 Print Plugin
+Name: Xerox 3020/3025 Print Plugin
+Summary: Print and scan with Xerox Phaser 3020 / WorkCentre 3025 over Wi-Fi
+Description: |-
+  Unofficial open-source utility, not affiliated with, endorsed by, or
+  sponsored by Xerox Corporation. All trademarks are the property of
+  their respective owners.
+
+  Free software under the GNU General Public License v3.0, originally
+  developed by xphilxs
+  (https://github.com/xphilxs/Xerox-3020-3025-Print-Plugin-for-Android),
+  including code derived from pirvu's android-print-plugin (MIT, see
+  NOTICE.txt in the source). This build is signed with a trueseat key,
+  so it cannot update over an upstream-signed install; uninstall that
+  first if present.
+
+  An Android Print Service plugin and scanner companion for Xerox
+  Phaser 3020 (print) and WorkCentre 3025 (print and scan) devices.
+  Print documents, photos, and web pages from any app through the
+  Android print system, and scan from the WorkCentre 3025 flatbed to
+  your phone. Communicates only over your local Wi-Fi network with
+  your printer: no cloud, no accounts, no telemetry.
+
+  Setup: enter your printer's local IP (or use discovery), then enable
+  the service in Android Settings > Connected devices > Printing.

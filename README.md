@@ -22,6 +22,7 @@ key.
 | App | Package | Notes |
 | --- | --- | --- |
 | SoftEther Server Manager | `io.github.trueopenseat.vpnsmgr` | Unofficial client; requires your own SoftEther VPN Server or Bridge. APKs are signed with the developer key (`CN=vpnsmgr-rs`), so installs from here and from GitHub releases update each other. |
+| Xerox 3020/3025 Print Plugin | `com.xeroxurf.printplugin` | Unofficial GPL-3.0 print/scan plugin by xphilxs for Xerox Phaser 3020 / WorkCentre 3025. APKs are signed with a trueseat key (`CN=trueseat Xerox print plugin`), so they cannot update over an upstream-signed install. |
 
 ## Layout
 
