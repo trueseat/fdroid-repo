@@ -1,0 +1,20 @@
+# fdroidserver configuration for the trueseat F-Droid repository.
+# The keystore and its password are NOT in this repo: they live in
+# ~/keys/ on the maintainer machine and in this repo's GitHub Actions
+# secrets (FDROID_KEYSTORE_BASE64 / FDROID_KEYSTORE_PASSWORD /
+# FDROID_KEY_ALIAS). CI materialises keystore.jks from the secrets and
+# passes the password via a generated config; see
+# .github/workflows/update-repo.yml (pending workflow-scope) and
+# scripts/add-release.sh.
+repo_url: https://trueseat.github.io/fdroid-repo/repo
+repo_name: trueseat F-Droid repo
+repo_description: >-
+  Self-hosted F-Droid repository for SoftEther Server Manager and other
+  trueseat apps. APKs are signed with the developer key; this repository's
+  index is signed with a dedicated repository key.
+repo_icon: icon.png
+archive_older: 5
+keystore: keystore.jks
+repo_keyalias: fdroid-repo
+keydname: CN=trueseat F-Droid repo, O=trueseat
+# keystorepass / keypass are injected at signing time, never committed.

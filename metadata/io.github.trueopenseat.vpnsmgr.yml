@@ -1,0 +1,25 @@
+Categories:
+  - Connectivity
+  - System
+License: Apache-2.0
+AuthorName: trueopenseat
+SourceCode: https://github.com/trueopenseat/vpnsmgr-rs
+IssueTracker: https://github.com/trueopenseat/vpnsmgr-rs/issues
+Changelog: https://github.com/trueopenseat/vpnsmgr-rs/releases
+
+AutoName: SoftEther Server Manager
+Name: SoftEther Server Manager
+Summary: Manage your own SoftEther VPN Server or Bridge
+Description: |-
+  Unofficial client. This app is not affiliated with or endorsed by the
+  SoftEther project, and it is not the official SoftEther Server Manager.
+  It requires your own SoftEther VPN Server or Bridge to connect to;
+  no account or third-party service is involved.
+
+  SoftEther Server Manager administers a SoftEther VPN Server or Bridge
+  from Android: virtual hubs, users and groups, sessions, listeners,
+  certificates, and server settings, with export/import of saved servers
+  (optionally encrypted with a file password).
+
+  Written in Rust. No ads, no analytics, no tracking. The app connects
+  only to the server you configure.
