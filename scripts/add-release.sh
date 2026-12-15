@@ -1,21 +1,48 @@
 #!/usr/bin/env bash
-# Add a vpnsmgr-rs release APK to this F-Droid repo and regenerate the
-# signed index.
+# Add a release APK to this F-Droid repo and regenerate the signed index.
 #
-# Usage: scripts/add-release.sh <version>     e.g. scripts/add-release.sh 0.1.3
+# Usage:
+#   scripts/add-release.sh <version>            # vpnsmgr-rs (legacy form)
+#   scripts/add-release.sh vpnsmgr <version>    e.g. add-release.sh vpnsmgr 0.1.3
+#   scripts/add-release.sh rustyhome <version>  e.g. add-release.sh rustyhome 0.2.0
 #
-# Requirements: gh (authenticated; the source repo is private, so in CI
-# this needs a token with read access to trueopenseat/vpnsmgr-rs stored
-# as the VPNSMGR_RELEASE_TOKEN secret), fdroidserver, a JDK, apksigner.
+# Requirements: gh (authenticated; the source repos are private, so in CI
+# this needs a token with read access stored as a secret, e.g.
+# VPNSMGR_RELEASE_TOKEN), fdroidserver (override binary with $FDROID),
+# a JDK, apksigner.
 # Signing: locally uses ~/keys/fdroid-repo.jks + password file; in CI
 # uses FDROID_KEYSTORE_BASE64 / FDROID_KEYSTORE_PASSWORD / FDROID_KEY_ALIAS.
 set -euo pipefail
 cd "$(dirname "$0")/.."
-VERSION="${1:?usage: add-release.sh <version>}"
-APK="vpnsmgr-${VERSION}-android.apk"
+
+if [ "$#" -eq 1 ]; then
+  APP="vpnsmgr"
+  VERSION="$1"
+elif [ "$#" -eq 2 ]; then
+  APP="$1"
+  VERSION="$2"
+else
+  echo "usage: add-release.sh [vpnsmgr|rustyhome] <version>" >&2
+  exit 2
+fi
+
+case "$APP" in
+  vpnsmgr)
+    APK="vpnsmgr-${VERSION}-android.apk"
+    SOURCE_REPO="trueopenseat/vpnsmgr-rs"
+    ;;
+  rustyhome)
+    APK="rustyhome-${VERSION}-arm64-v8a.apk"
+    SOURCE_REPO="trueseat/rustyhome"
+    ;;
+  *)
+    echo "unknown app: $APP (expected vpnsmgr or rustyhome)" >&2
+    exit 2
+    ;;
+esac
 
 if [ ! -f "repo/${APK}" ]; then
-  gh release download "v${VERSION}" --repo trueopenseat/vpnsmgr-rs \
+  gh release download "v${VERSION}" --repo "$SOURCE_REPO" \
     -p "${APK}" -D repo
 fi
 
@@ -32,5 +59,5 @@ fi
 printf 'keystorepass: %s\nkeypass: %s\n' "$PW" "$PW" >> config.yml
 chmod 600 config.yml keystore.jks
 
-fdroid update
+"${FDROID:-fdroid}" update
 echo "Index regenerated. Commit repo/ and push; GitHub Pages serves it."

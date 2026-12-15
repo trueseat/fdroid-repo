@@ -23,6 +23,7 @@ key.
 | --- | --- | --- |
 | SoftEther Server Manager | `io.github.trueopenseat.vpnsmgr` | Unofficial client; requires your own SoftEther VPN Server or Bridge. APKs are signed with the developer key (`CN=vpnsmgr-rs`), so installs from here and from GitHub releases update each other. |
 | Xerox 3020/3025 Print Plugin | `com.xeroxurf.printplugin` | Unofficial GPL-3.0 print/scan plugin by xphilxs for Xerox Phaser 3020 / WorkCentre 3025. APKs are signed with a trueseat key (`CN=trueseat Xerox print plugin`), so they cannot update over an upstream-signed install. |
+| rustyhome | `dev.rustyhome` | Fast, private Android launcher in Rust on GPUI; no INTERNET permission. Licence not yet decided by the owner; source repo currently private. APKs are signed with the developer key (`CN=rustyhome`); the first signed release does not update over earlier debug-signed builds. |
 
 ## Layout
 
@@ -56,8 +57,9 @@ Two different keys, do not confuse them:
 ## Adding a release
 
 ```sh
-scripts/add-release.sh 0.1.3   # downloads the APK, regenerates index
-git add repo metadata && git commit -m "Add vpnsmgr 0.1.3" && git push
+scripts/add-release.sh 0.1.3            # vpnsmgr (legacy form)
+scripts/add-release.sh rustyhome 0.2.0  # rustyhome
+git add repo metadata && git commit -m "Add <app> <version>" && git push
 ```
 
 GitHub Pages redeploys automatically. CI automation for this is

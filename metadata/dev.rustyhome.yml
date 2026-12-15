@@ -1,0 +1,35 @@
+Categories:
+  - System
+License: LicenseRef-PendingOwnerDecision
+AuthorName: trueseat
+SourceCode: https://github.com/trueseat/rustyhome
+IssueTracker: https://github.com/trueseat/rustyhome/issues
+Changelog: https://github.com/trueseat/rustyhome/releases
+
+AutoName: rustyhome
+Name: rustyhome
+Summary: Fast, private Android launcher written in Rust on GPUI
+Description: |-
+  rustyhome is a super fast, efficient Android launcher written in
+  Rust, built on GPUI (the GPU-accelerated UI framework from Zed).
+
+  All the standard functionality you expect from a launcher like
+  Google's — home screens, dock, folders, app drawer with fast
+  incremental search, app shortcuts, widgets, opt-in count-only
+  notification badges, icon packs, adaptive/themed icons, work
+  profile support, layout export/import — with none of the baggage:
+
+  * No telemetry, no reporting, no ads
+  * No internet connection: the app does not request the INTERNET permission at all; the only declarations are two signature-level HOME-role permissions (widget hosting, private space) that grant no data access. Notification access for badges is user-granted opt-in only, count-only, and notification content is never read.
+  * No log scraping: nothing leaves the device, ever
+
+  Privacy is not a setting; it is the absence of the code and
+  permissions that could violate it. Layout and settings stay in
+  app-private storage; there is no account and no cloud.
+
+  Note: the project's licence has not been decided by the owner yet,
+  and the source repository is currently private. This signed build
+  does not update over earlier debug-signed builds; export your
+  layout, uninstall, install, and import.
+
+  Requires arm64 (64-bit) and Android 8.0 or newer.
