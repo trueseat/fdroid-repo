@@ -1,2 +1,4 @@
 keystore.jks
 *.jks
+archive/
+tmp/
