@@ -20,7 +20,7 @@ Description: |-
   profile support, layout export/import — with none of the baggage:
 
   * No telemetry, no reporting, no ads
-  * No internet connection: the app does not request the INTERNET permission at all; the only declarations are two signature-level HOME-role permissions (widget hosting, private space) that grant no data access. Notification access for badges is user-granted opt-in only, count-only, and notification content is never read.
+  * No internet connection: the app does not request the INTERNET permission at all; the only declarations are two signature-level HOME-role permissions (widget hosting, private space) plus normal-level EXPAND_STATUS_BAR for the swipe-down notification shade (since 0.4.0), none granting data access. Notification access for badges is user-granted opt-in only, count-only, and notification content is never read.
   * No log scraping: nothing leaves the device, ever
 
   Privacy is not a setting; it is the absence of the code and
