@@ -1,0 +1,30 @@
+Categories:
+  - Connectivity
+License: Apache-2.0
+AuthorName: SoftEther VPN Project
+WebSite: https://www.softether.org/
+SourceCode: https://github.com/SoftEtherVPN/SoftEtherVPN
+IssueTracker: https://github.com/SoftEtherVPN/SoftEtherVPN/issues
+Changelog: https://github.com/SoftEtherVPN/SoftEtherVPN/releases
+
+AutoName: SoftEther VPN
+Name: SoftEther VPN
+Summary: Official SoftEther VPN client for Android (Developer Edition)
+Description: |-
+  The official SoftEther VPN client for Android, from the SoftEther VPN
+  Project's Developer Edition repository
+  (https://github.com/SoftEtherVPN/SoftEtherVPN), redistributed here
+  unmodified. The APK is signed with the project's own release key
+  (CN=SoftEtherVPN Android release key), so installs from here and from
+  the official GitHub releases update each other.
+
+  This is the VPN *client*: it connects to a SoftEther VPN Server you
+  run or have an account on, using Android's VpnService. It is distinct
+  from SoftEther Server Manager (also in this repository), which is an
+  unofficial tool for administering a server.
+
+  Note: the Android client is part of the Developer Edition, which the
+  project describes as containing experimental code; the app itself
+  reports version 1.0-android-preview. Only the arm64-v8a build is
+  mirrored here; armeabi-v7a and x86_64 builds are available from the
+  official releases page.
