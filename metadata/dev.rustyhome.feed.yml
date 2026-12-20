@@ -1,0 +1,28 @@
+Categories:
+  - System
+License: LicenseRef-PendingOwnerDecision
+AuthorName: trueseat
+SourceCode: https://github.com/trueseat/rustyfeed
+IssueTracker: https://github.com/trueseat/rustyfeed/issues
+Changelog: https://github.com/trueseat/rustyfeed/releases
+
+AutoName: rustyhome Feed
+Name: rustyhome Feed
+Summary: Reddit + Wykop -1 feed panel companion for rustyhome
+Description: |-
+  rustyfeed is the discovery feed (-1 panel, left of the first
+  home screen) for the rustyhome launcher, as a separate
+  companion app so rustyhome itself never needs the INTERNET
+  permission.
+
+  It implements the standard ILauncherOverlay provider protocol
+  and fetches public Reddit subreddit RSS and Wykop RSS feeds
+  you configure: no login, no API keys, no tracking, no ads.
+  Offline cache, text-only rows for old devices, refresh only
+  when the panel opens or you tap Refresh.
+
+  This is the only rustyhome app with the INTERNET permission,
+  used solely for the configured public feeds.
+
+  Note: the project's licence has not been decided by the owner
+  yet. Requires Android 8.0 or newer and rustyhome 0.12.0+.

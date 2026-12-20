@@ -36,13 +36,17 @@ case "$APP" in
     APK="rustyhome-${VERSION}-arm64-v8a.apk"
     SOURCE_REPO="trueseat/rustyhome"
     ;;
+  rustyfeed)
+    APK="rustyfeed-${VERSION}.apk"
+    SOURCE_REPO="trueseat/rustyfeed"
+    ;;
   softether)
     APK="softether-vpnclient-android-${VERSION}-arm64-v8a.apk"
     SOURCE_REPO="SoftEtherVPN/SoftEtherVPN"
     TAG="${VERSION}"
     ;;
   *)
-    echo "unknown app: $APP (expected vpnsmgr, rustyhome or softether)" >&2
+    echo "unknown app: $APP (expected vpnsmgr, rustyhome, rustyfeed or softether)" >&2
     exit 2
     ;;
 esac
