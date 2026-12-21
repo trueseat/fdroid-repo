@@ -26,6 +26,12 @@ Description: |-
   Offline cache, images optional/off by default for old devices,
   refresh only when the panel opens or you tap Refresh.
 
+  Since 0.3.0 built with Rust+GPUI like rustyhome (arm64-v8a
+  only), with an agent-built feed: typed ontology items under a
+  versioned guideline, deterministic publish gate (evidence,
+  dedupe, expiry, quotas, provenance), auto+quarantine approval
+  with a review queue, and why-shown on every item.
+
   This is the only rustyhome app with the INTERNET permission,
   used solely for the configured public feeds.
 
