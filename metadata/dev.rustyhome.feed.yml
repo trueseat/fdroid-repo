@@ -8,18 +8,23 @@ Changelog: https://github.com/trueseat/rustyfeed/releases
 
 AutoName: rustyhome Feed
 Name: rustyhome Feed
-Summary: Reddit + Wykop -1 feed panel companion for rustyhome
+Summary: Wykop mikroblog/news, Reddit + any RSS -1 feed for rustyhome
 Description: |-
   rustyfeed is the discovery feed (-1 panel, left of the first
   home screen) for the rustyhome launcher, as a separate
   companion app so rustyhome itself never needs the INTERNET
   permission.
 
-  It implements the standard ILauncherOverlay provider protocol
-  and fetches public Reddit subreddit RSS and Wykop RSS feeds
-  you configure: no login, no API keys, no tracking, no ads.
-  Offline cache, text-only rows for old devices, refresh only
-  when the panel opens or you tap Refresh.
+  It implements the standard ILauncherOverlay provider protocol.
+  Timeline 1/2/6/12/24h and source switching (All / Mikroblog /
+  News / Reddit / Custom / Saved), ranking that prefers Wykop
+  mikroblog over news and followed tags over popular topics.
+  Wykop mikroblog/tags use the official API v3 with your own
+  developer-panel app key/secret entered in Settings (no bundled
+  secret); Wykop news, Reddit and generic RSS/Atom/JSON Feed
+  URLs + OPML work keyless. No login, no tracking, no ads.
+  Offline cache, images optional/off by default for old devices,
+  refresh only when the panel opens or you tap Refresh.
 
   This is the only rustyhome app with the INTERNET permission,
   used solely for the configured public feeds.
