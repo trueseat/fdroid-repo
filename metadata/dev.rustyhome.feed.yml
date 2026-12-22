@@ -8,7 +8,7 @@ Changelog: https://github.com/trueseat/rustyfeed/releases
 
 AutoName: rustyhome Feed
 Name: rustyhome Feed
-Summary: Wykop mikroblog/news, Reddit + any RSS -1 feed for rustyhome
+Summary: Wykop/Reddit/RSS + agent JSON-LD endpoint -1 feed for rustyhome
 Description: |-
   rustyfeed is the discovery feed (-1 panel, left of the first
   home screen) for the rustyhome launcher, as a separate
@@ -32,8 +32,16 @@ Description: |-
   dedupe, expiry, quotas, provenance), auto+quarantine approval
   with a review queue, and why-shown on every item.
 
+  Since 0.5.0 it can also subscribe to extension endpoints:
+  shared JSON-LD rf:FeedDocument feeds maintained by an agent
+  service or static HTTPS host, fetched with conditional GET,
+  checked by the publish gate (auto+quarantine), rendered from
+  the ontology skeleton. Bearer/Basic auth, pause/unsubscribe
+  and audit per endpoint; component definitions are proposed,
+  never auto-approved.
+
   This is the only rustyhome app with the INTERNET permission,
-  used solely for the configured public feeds.
+  used solely for the configured feeds and endpoints.
 
   Note: the project's licence has not been decided by the owner
   yet. Requires Android 8.0 or newer and rustyhome 0.12.0+.
