@@ -75,4 +75,7 @@ printf 'keystorepass: %s\nkeypass: %s\n' "$PW" "$PW" >> config.yml
 chmod 600 config.yml keystore.jks
 
 "${FDROID:-fdroid}" update
+
+# On a fresh checkout fdroid deletes localized icons that its own index still names; put those back.
+git ls-files --deleted -z -- 'repo/*/icon_*.png' | xargs -0 -r git checkout --
 echo "Index regenerated. Commit repo/ and push; GitHub Pages serves it."
