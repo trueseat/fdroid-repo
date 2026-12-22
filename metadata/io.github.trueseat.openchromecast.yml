@@ -1,0 +1,27 @@
+Categories:
+  - Connectivity
+License: MIT
+AuthorName: trueseat
+SourceCode: https://github.com/trueseat/openchromecast
+IssueTracker: https://github.com/trueseat/openchromecast/issues
+Changelog: https://github.com/trueseat/openchromecast/releases
+
+AutoName: OpenCast Receiver
+Name: OpenCast Receiver
+Summary: Receive Google Cast media on an Android phone, tablet or TV
+Description: |-
+  Turns an Android device into a Google Cast receiver: senders on the
+  same network, such as Home Assistant or VLC, find it and play media
+  to it.
+
+  This is a fork of openchromecast by yukarikaname
+  (https://github.com/yukarikaname/openchromecast, MIT). It keeps the
+  same Cast id between starts, so Home Assistant does not list a new
+  device each time, and adds HLS playback for camera streams.
+
+  YouTube, Google Home and other apps that use Google's Cast library
+  need a certified device and will not connect. DRM-protected content
+  and screen mirroring are not supported.
+
+  Independent project, not affiliated with, endorsed by, or sponsored
+  by Google. Google Cast and Chromecast are trademarks of Google LLC.
