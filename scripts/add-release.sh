@@ -7,6 +7,7 @@
 #   scripts/add-release.sh rustyhome <version>  e.g. add-release.sh rustyhome 0.2.0
 #   scripts/add-release.sh softether <version>  e.g. add-release.sh softether 5.2.5192 (official SoftEtherVPN/SoftEtherVPN arm64 APK, tag has no v prefix)
 #   scripts/add-release.sh opencast <version>   e.g. add-release.sh opencast 1.2.2
+#   scripts/add-release.sh oldbuddy <version>   e.g. add-release.sh oldbuddy 2.9.1.1 (put the APK in repo/ first: the source repo is private)
 #
 # Requirements: gh (authenticated; the source repos are private, so in CI
 # this needs a token with read access stored as a secret, e.g.
@@ -24,7 +25,7 @@ elif [ "$#" -eq 2 ]; then
   APP="$1"
   VERSION="$2"
 else
-  echo "usage: add-release.sh [vpnsmgr|rustyhome|rustyfeed|softether|opencast] <version>" >&2
+  echo "usage: add-release.sh [vpnsmgr|rustyhome|rustyfeed|softether|opencast|oldbuddy] <version>" >&2
   exit 2
 fi
 
@@ -50,8 +51,12 @@ case "$APP" in
     APK="opencast-receiver-${VERSION}.apk"
     SOURCE_REPO="trueseat/openchromecast"
     ;;
+  oldbuddy)
+    APK="old-buddy-${VERSION}-arm64-v8a.apk"
+    SOURCE_REPO="trueseat/old-buddy"
+    ;;
   *)
-    echo "unknown app: $APP (expected vpnsmgr, rustyhome, rustyfeed, softether or opencast)" >&2
+    echo "unknown app: $APP (expected vpnsmgr, rustyhome, rustyfeed, softether, opencast or oldbuddy)" >&2
     exit 2
     ;;
 esac

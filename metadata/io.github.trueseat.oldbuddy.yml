@@ -1,0 +1,37 @@
+Categories:
+  - System
+License: Apache-2.0
+AuthorName: trueseat
+WebSite: https://github.com/ghorbelhamdi/buddy-android
+SourceCode: https://github.com/trueseat/old-buddy
+
+AutoName: Old Buddy
+Name: Old Buddy
+Summary: AI agents that use your phone, on Android 10 too
+Description: |-
+  A fork of Buddy (https://github.com/ghorbelhamdi/buddy-android,
+  Apache-2.0) that also runs on Android 10 and adds a wake word. On the
+  phone it's called Buddy. It has its own app ID and signing key, so it
+  installs next to the official Buddy and shares no data with it.
+
+  Buddy lets AI coding agents use your phone: Claude Code, Codex,
+  Antigravity, Grok, or OpenCode's free models with no account. Type or
+  say what you want in the floating chat bubble. Buddy reads the screen,
+  taps and types through its accessibility service, and asks before
+  anything is sent, posted, bought or deleted.
+
+  Wake word: say "Hey Buddy", or a phrase you choose, to start talking.
+  It is off until you turn it on in Settings > Voice, needs a download
+  of about 60 MB, and is recognised on the phone.
+
+  The agents run in a small Alpine Linux inside the app, downloaded at
+  setup together with the official command-line tool of each agent you
+  pick. What you ask and what is on the screen go to that agent's
+  provider.
+
+  On Android 10 there is no background mode, and Android asks before an
+  agent takes screenshots. Requires arm64 and Android 10 or newer. The
+  source repository is currently private.
+
+  Not affiliated with the Buddy project, Anthropic, OpenAI, Google or
+  xAI.

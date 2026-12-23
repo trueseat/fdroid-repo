@@ -25,6 +25,7 @@ key.
 | Xerox 3020/3025 Print Plugin | `com.xeroxurf.printplugin` | Unofficial GPL-3.0 print/scan plugin by xphilxs for Xerox Phaser 3020 / WorkCentre 3025. APKs are signed with a trueseat key (`CN=trueseat Xerox print plugin`), so they cannot update over an upstream-signed install. |
 | SoftEther VPN | `org.softether.android` | Official SoftEther VPN client for Android from the SoftEther VPN Project's Developer Edition repo, redistributed unmodified (arm64-v8a only here). APK signed with the project's release key (`CN=SoftEtherVPN Android release key`), so installs from here and from official GitHub releases update each other. Distinct from SoftEther Server Manager above, which administers a server. |
 | rustyhome | `dev.rustyhome` | Fast, private Android launcher in Rust on GPUI; no INTERNET permission. Licence not yet decided by the owner; source repo currently private. APKs are signed with the developer key (`CN=rustyhome`); the first signed release does not update over earlier debug-signed builds. |
+| Old Buddy | `io.github.trueseat.oldbuddy` | Fork of [Buddy](https://github.com/ghorbelhamdi/buddy-android) (Apache-2.0) that also runs on Android 10 and has a wake word; source repo currently private. arm64 only. APKs are signed with a trueseat key (`CN=trueseat Old Buddy`) and have their own app ID, so it installs next to the official Buddy. |
 
 ## Layout
 
@@ -61,6 +62,7 @@ Two different keys, do not confuse them:
 scripts/add-release.sh 0.1.3            # vpnsmgr (legacy form)
 scripts/add-release.sh rustyhome 0.2.0  # rustyhome
 scripts/add-release.sh softether 5.2.5192  # official SoftEther VPN client
+scripts/add-release.sh oldbuddy 2.9.1.1    # Old Buddy (put its APK in repo/ first)
 git add repo metadata && git commit -m "Add <app> <version>" && git push
 ```
 
