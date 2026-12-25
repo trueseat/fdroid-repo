@@ -1,0 +1,37 @@
+Categories:
+  - Connectivity
+  - System
+License: Apache-2.0
+AuthorName: trueseat
+SourceCode: https://github.com/trueseat/open-ipcam
+IssueTracker: https://github.com/trueseat/open-ipcam/issues
+
+AutoName: Open IPCam
+Name: Open IPCam
+Summary: Turn an old tablet or phone into a Home Assistant camera
+Description: |-
+  Open IPCam turns an Android device into a network camera that keeps
+  running in the background while another app, such as your dashboard,
+  is on the screen.
+
+  EARLY TEST VERSION: tested with Home Assistant and simulated cameras,
+  but hardly on real devices yet.
+
+  * Works with Home Assistant's ONVIF and Android IP Webcam integrations
+  * Live video as H.264 (RTSP) and MJPEG, snapshots, optional sound
+  * Motion detection, recording, battery and light sensors
+  * Web page for watching and for the camera's controls
+  * Set up once; starts again after a restart (on Android 11 and later
+    this needs an extra permission, or one tap)
+
+  Everything stays on your own network: no account, no cloud, no ads, no
+  tracking. A password is generated during set-up; keep one set, and do
+  not open the camera's port to the internet, because the connection is
+  not encrypted.
+
+  For ONVIF, switch on automatic date and time on the device. Test builds
+  that were installed by hand before 0.1.2 have another signing key and
+  must be uninstalled first.
+
+  Written in Rust, with a thin Kotlin layer. Not affiliated with the app
+  "IP Webcam", Home Assistant or ONVIF.
