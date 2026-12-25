@@ -18,6 +18,7 @@ Description: |-
   but hardly on real devices yet.
 
   * Works with Home Assistant's ONVIF and Android IP Webcam integrations
+  * Front or back camera, switchable from the app and Home Assistant
   * Live video as H.264 (RTSP) and MJPEG, snapshots, optional sound
   * Motion detection, recording, battery and light sensors
   * Web page for watching and for the camera's controls
