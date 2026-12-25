@@ -20,9 +20,9 @@ Description: |-
   taps and types through its accessibility service, and asks before
   anything is sent, posted, bought or deleted.
 
-  Wake word: say "Hey Buddy", or a phrase you choose, to start talking.
-  It is off until you turn it on in Settings > Voice, needs a download
-  of about 60 MB, and is recognised on the phone.
+  Wake word: say a phrase of your choice to start talking. It is off
+  until you turn it on in Settings > Voice and record the phrase 3 to 5
+  times. It is learned and recognised on the phone, with no download.
 
   The agents run in a small Alpine Linux inside the app, downloaded at
   setup together with the official command-line tool of each agent you
