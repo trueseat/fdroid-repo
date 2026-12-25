@@ -17,7 +17,9 @@ Description: |-
   EARLY TEST VERSION: tested with Home Assistant and simulated cameras,
   but hardly on real devices yet.
 
-  * Works with Home Assistant's ONVIF and Android IP Webcam integrations
+  * Own Home Assistant integration (install with HACS): encrypted, and it
+    checks that it talks to your camera and to nobody in between
+  * Also works with the ONVIF and Android IP Webcam integrations
   * Front or back camera, switchable from the app and Home Assistant
   * Live video as H.264 (RTSP) and MJPEG, snapshots, optional sound
   * Motion detection, recording, battery and light sensors
@@ -27,8 +29,8 @@ Description: |-
 
   Everything stays on your own network: no account, no cloud, no ads, no
   tracking. A password is generated during set-up; keep one set, and do
-  not open the camera's port to the internet, because the connection is
-  not encrypted.
+  not open the camera's port to the internet. ONVIF and Android IP Webcam
+  are not encrypted; the own integration is.
 
   For ONVIF, switch on automatic date and time on the device. Test builds
   that were installed by hand before 0.1.2 have another signing key and
